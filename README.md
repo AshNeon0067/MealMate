@@ -16,4 +16,6 @@ A Java web application built with JSP, Jakarta Servlets, and MySQL for recipe di
 ## Local Setup & Running the Project
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/dInGdOnG0001/MealMate1.git](https://github.com/dInGdOnG0001/MealMate1.git)
+   git clone [https://github.com/dInGdOnG0001/MealMate.git](https://github.com/dInGdOnG0001/MealMate.git)
+
+
