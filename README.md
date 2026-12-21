@@ -9,7 +9,7 @@ A Java web application built with JSP, Jakarta Servlets, and MySQL for recipe di
 - **Community Forum:** Create posts, like recipes/discussions, and post threaded replies (`PostServlet`, `LikePostServlet`, `ReplyServlet`).
 
 ## Tech Stack
-- **Backend:** Java, Jakarta Servlet API, JSP
+- **Backend:** Java, Jakarta Servlet API, JSP 
 - **Server:** Apache Tomcat 10.1
 - **Database:** MySQL (`mealmatedb`) via JDBC
 
